@@ -4,22 +4,27 @@
 <h1>XA-TRUST Verificar</h1>
 <p>Hash esperado (do QR):</p>
 <div id="e" style="word-break:break-all"></div>
-<p>Escolha o arquivo para conferir:</p>
+<p><button id="t" style="font-size:18px;padding:12px">Testar com o E14.json de exemplo</button></p>
+<p>Ou escolha o arquivo para conferir:</p>
 <input type="file" id="f">
 <div id="r" style="word-break:break-all;margin-top:16px"></div>
 <script>
 const esperado=location.hash.slice(1).toLowerCase();
 document.getElementById("e").textContent=esperado||"(nenhum hash no link)";
-async function verificar(){
-  const f=document.getElementById("f").files[0];
-  if(!f) return;
-  const b=await f.arrayBuffer();
+async function conferir(b){
   const h=await crypto.subtle.digest("SHA-256",b);
   const s=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
   let v="";
   if(esperado) v=(s===esperado)?"<h2>VERDADEIRO</h2>":"<h2>FALSO</h2>";
   document.getElementById("r").innerHTML=v+"Hash do arquivo:<br>"+s;
 }
-document.getElementById("f").addEventListener("change",verificar);
+document.getElementById("f").addEventListener("change",async()=>{
+  const f=document.getElementById("f").files[0];
+  if(f) conferir(await f.arrayBuffer());
+});
+document.getElementById("t").addEventListener("click",async()=>{
+  const r=await fetch("E14.json");
+  conferir(await r.arrayBuffer());
+});
 </script>
 </body></html>
