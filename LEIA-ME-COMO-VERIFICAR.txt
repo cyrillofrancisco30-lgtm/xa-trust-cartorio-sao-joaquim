@@ -1,0 +1,29 @@
+PACOTE DE VERIFICACAO - XA-TRUST
+Cartorio Flores Nunes - Sao Joaquim / SC
+Francisco Fernando Lopes Cyrillo - 16/12/2026
+
+COMO VERIFICAR EM 3 PASSOS, SEM PRECISAR DE MIM:
+
+1. Abra o site: https://xa-trust-verifier.onrender.com/verificar.html
+   Ou abra o arquivo verificar.html que esta nesta pasta.
+
+2. Escolha um arquivo desta pasta (ex: E14.json)
+   O site vai mostrar o SHA-256 dele.
+
+3. Confira no Bitcoin:
+   - Abra o arquivo .ots correspondente no site mempool.space
+   - Ou rode no celular/computador: ots info E14.json.ots
+   - Tem que aparecer: BitcoinBlockHeaderAttestation
+
+PROVAS NESTE PACOTE:
+- Relatorio Piloto - Bloco 978947 - TX 86cd16c8ef5d956cb4dc579574a108402a23e60b76537e13dcec57c6d53c1c1e
+- Certidao Teste - Bloco 979007
+- E14 Assinatura - Bloco 980360
+- Lote 3 RTD - Bloco 980375
+
+REGRA DE OURO:
+IDENTIDADE != INTEGRIDADE != VERDADE SEMANTICA
+Bitcoin prova que existia naquela hora e nunca mudou.
+Bitcoin NAO prova quem assinou, nem se e verdade. Isso e o cartorio que prova.
+
+Site: https://xa-trust-verifier.onrender.com/verificar.html
