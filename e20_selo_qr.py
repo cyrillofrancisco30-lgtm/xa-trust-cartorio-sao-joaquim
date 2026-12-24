@@ -4,7 +4,7 @@ from pathlib import Path
 arquivo = sys.argv[1] if len(sys.argv) > 1 else "doc1.txt"
 dados = Path(arquivo).read_bytes()
 h = hashlib.sha256(dados).hexdigest()
-link = f"https://cyrillofrancisco30-lgtm.github.io/xa-trust-verifier/verificar.html#{h}"
+link = f"https://xa-trust-verifier.onrender.com/verificar.html#{h}"
 
 qr = segno.make(link)
 qr.save(f"selo_{Path(arquivo).stem}.png", scale=10, border=2)
