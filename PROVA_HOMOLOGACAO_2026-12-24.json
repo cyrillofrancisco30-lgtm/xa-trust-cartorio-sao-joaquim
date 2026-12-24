@@ -1,0 +1,24 @@
+{
+  "tipo": "homologacao_arm_ttk",
+  "data": "2026-12-24",
+  "repo_origem": "cyrillofrancisco30-lgtm/arm-ttk",
+  "commit": "0978b28",
+  "run_produtor": 51522400680,
+  "run_validador": 51522459097,
+  "dependencias_fixadas": {
+    "cryptography": "51.0.1",
+    "rfc8785": "0.1.4"
+  },
+  "arquivos": [
+    {
+      "arquivo": "homologacao_2026-12-24_validated-graph.json",
+      "hash": "8049d80b269f29569302057af84580432c5c68b30e1df7b95a4f0523a99809b1"
+    },
+    {
+      "arquivo": "homologacao_2026-12-24_evidence_aep.json",
+      "hash": "0442215d6f6dbe8e74226b6aa9dd9fc96c04f0c32412a07d2211e4adfe975876"
+    }
+  ],
+  "prev_hash": "2f4c961408d35aaab87d1dc51af43a81bd8c15c2f650c85fe8905bd2854d462a",
+  "hash_registro": "fe35d153e95c3398ff7a6e21253a63eb38e3dcf8efe7664228e76d2e6c263be4"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "validated",
+  "ruid_recorded": "51522400680",
+  "manifest_ruid": "51522400680",
+  "sha": "0978b2844bc8a7fe8494dd4ac03d22421910d7ae",
+  "run_id": "51522400680",
+  "checks_passed": [
+    "sha",
+    "run_id",
+    "repository",
+    "workflow"
+  ]
+}
